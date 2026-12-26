@@ -18,7 +18,7 @@ Claude Code plugin marketplace by LevNas.
 | [ccevolve](https://github.com/LevNas/ccevolve) | Self-improving workflow for Claude Code | `/plugin install ccevolve@levnas-plugins` |
 | [ccorch](https://github.com/LevNas/ccorch) | tmux pane orchestration: separate sessions for cross-repository and supervised work | `/plugin install ccorch@levnas-plugins` |
 | [ccaudit](https://github.com/LevNas/ccaudit) | Audit-trail capture for AI-assisted work (Stop-hook flush + /audit-flush) | `/plugin install ccaudit@levnas-plugins` |
-| [ccguard](https://github.com/LevNas/ccguard) | Deterministic PreToolUse guards (blocks AI attribution in commits) | `/plugin install ccguard@levnas-plugins` |
+| [ccguard](https://github.com/LevNas/ccguard) | Deterministic guards (blocks AI attribution in commits, gates Claude's pushes and gh posts) | `/plugin install ccguard@levnas-plugins` |
 | [ccharness](https://github.com/LevNas/ccharness) | Harness: leaf agent catalog, parallel worktrees, scaffold, ship, worktree cleanup, hard-deny floor hook | `/plugin install ccharness@levnas-plugins` |
 | [ccwrite](https://github.com/LevNas/ccwrite) | Japanese writing: norms, channel/recipient router, batch copy-editor, warn-only Markdown rendering checks | `/plugin install ccwrite@levnas-plugins` |
 | [ccreview](https://github.com/LevNas/ccreview) | Merge-time review gate (prototype): perspective reviewers, command gates, bounded auto-fix loop with an allowlist hook on the fix agent | `/plugin install ccreview@levnas-plugins` |
