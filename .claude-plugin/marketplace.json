@@ -68,7 +68,7 @@
     },
     {
       "name": "ccharness",
-      "description": "Harness for Claude Code. Eight leaf agent types with model and effort pinned per type, a tier guard, an agent ledger and parallel-worktree fan-out, plus scaffolded rules and permissions.deny, ship, worktree cleanup, a hard-deny floor hook and an always-on budget check.",
+      "description": "Harness for Claude Code. Nine leaf agent types with model and effort pinned per type, a tier guard, an agent ledger and parallel-worktree fan-out, plus scaffolded rules and permissions.deny, ship, worktree cleanup, a hard-deny floor hook and an always-on budget check.",
       "source": {
         "source": "url",
         "url": "https://github.com/LevNas/ccharness.git",
